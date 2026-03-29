@@ -29,3 +29,12 @@ dependencyResolutionManagement {
 }
 
 include(":composeApp")
+include(":navigation")
+include(":feature:settings")
+include(":shared")
+include(":feature:root:joke")
+include(":feature:root:home")
+include(":feature:root:details")
+include(":feature:root")
+include(":feature:root:saved")
+include(":di")
